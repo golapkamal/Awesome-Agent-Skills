@@ -1715,6 +1715,12 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** - Research any topic across Reddit, X, YouTube, HN, Polymarket, and the web, ranked by upvotes, likes, and real money instead of editors
 - **[santifer/career-ops](https://github.com/santifer/career-ops)** - 14-skill collection for AI-powered job search: JD evaluation with A-F scoring, ATS-optimized PDF generation, portal scanners (Greenhouse/Ashby/Lever), interview prep with STAR+R, batch processing, and a Go dashboard TUI
 - **[pattern-ai-labs/agentcall](https://github.com/pattern-ai-labs/agentcall)** - Let your AI agents join Google Meet, Zoom, Teams calls and collaborate like a real team-mate.
+- **[sanjay3290/atlassian](https://github.com/sanjay3290/ai-skills/tree/main/skills/atlassian)** - Manage Jira issues and Confluence pages in Atlassian Cloud
+- **[sanjay3290/google-workspace](https://github.com/sanjay3290/ai-skills/tree/main/skills)** - Gmail, Calendar, Docs, Sheets, Slides, and Drive integrations
+- **[sanjay3290/manus](https://github.com/sanjay3290/ai-skills/tree/main/skills/manus)** - Delegate research and report tasks to Manus AI agent
+- **[sanjay3290/notebooklm](https://github.com/sanjay3290/ai-skills/tree/main/skills/notebooklm)** - Query Google NotebookLM notebooks with batch queries and exports
+- **[sanjay3290/outline](https://github.com/sanjay3290/ai-skills/tree/main/skills/outline)** - Search, create, and manage Outline wiki documents
+- **[sanjay3290/telegram](https://github.com/sanjay3290/ai-skills/tree/main/skills/telegram)** - Telegram bot messaging, alerts, and approve-from-phone questions
 
 </details>
 
@@ -1798,6 +1804,11 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[dembrandt/dembrandt-skills](https://github.com/dembrandt/dembrandt-skills)** - UX and design system skills: hierarchy, typography, accessibility, interactions
 - **[GanyuanRan/Aegis](https://github.com/GanyuanRan/Aegis)** - Evidence-driven method pack for AI coding agents
 - **[baskduf/codex-fable5](https://github.com/baskduf/FableCodex/tree/main/plugins/codex-fable5/skills/codex-fable5)** - Evidence-based workflow gates for Codex
+- **[sanjay3290/azure-devops](https://github.com/sanjay3290/ai-skills/tree/main/skills/azure-devops)** - Azure DevOps work items, repos, PRs, and pipelines
+- **[sanjay3290/jules](https://github.com/sanjay3290/ai-skills/tree/main/skills/jules)** - Delegate coding tasks to Google Jules for async fixes
+- **[sanjay3290/mysql](https://github.com/sanjay3290/ai-skills/tree/main/skills/mysql)** - Safe read-only MySQL queries with write protection
+- **[sanjay3290/mssql](https://github.com/sanjay3290/ai-skills/tree/main/skills/mssql)** - Safe read-only SQL queries against Microsoft SQL Server
+- **[sanjay3290/apple-container](https://github.com/sanjay3290/ai-skills/tree/main/skills/apple-container)** - Run OCI containers on Apple-silicon macOS without Docker
 
 </details>
 
@@ -1854,6 +1865,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[meodai/skill.color-expert](https://github.com/meodai/skill.color-expert)** - Color science expert skill with 286K words of reference material covering OKLCH/OKLAB, palette generation, accessibility/contrast, color naming, pigment mixing, and historical color theory
 - **[aklofas/kicad-happy](https://github.com/aklofas/kicad-happy)** - AI-powered KiCad electronics design review and analysis
 - **[bitwize-music-studio/claude-ai-music-skills](https://github.com/bitwize-music-studio/claude-ai-music-skills)** - Full-lifecycle AI music album production
+- **[sanjay3290/elevenlabs](https://github.com/sanjay3290/ai-skills/tree/main/skills/elevenlabs)** - Text-to-speech narration and podcast generation via ElevenLabs
+- **[sanjay3290/google-tts](https://github.com/sanjay3290/ai-skills/tree/main/skills/google-tts)** - Narration and podcasts using Google Cloud TTS voices
 
 </details>
 
